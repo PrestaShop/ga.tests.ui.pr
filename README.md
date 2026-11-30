@@ -37,7 +37,7 @@ After that, it's very simple :
 |     `DEV Mode`      |               Enable/Disable the developer mode               |                   `false`                    |
 |  `Rebase or merge`  | Git method to use to get the last updates for target branches |                   `rebase`                   |
 |    `PHP version`    |      PHP version to use to setup PrestaShop environment       |                    `8.1`                     |
-|   `Node Version`    |      Node version to use to setup PrestaShop environment      |                     `14`                     |
+|   `Node Version`    | Node version to use to setup PrestaShop environment (`Auto`: the one the core's `setup-env` action builds with) |                    `Auto`                    |
 |     `Database`      |         Database engine on which PrestaShop will run          |                    `mysql`                   |
 
 ⚠️ You can test your pull request on mysql or mariadb, if you feel like the SQL engine could have a significant impact on the modifications you made, then you should run both.

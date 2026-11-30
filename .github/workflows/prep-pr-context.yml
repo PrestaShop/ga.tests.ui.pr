@@ -24,7 +24,7 @@ on:
         type: string
         default: Auto
       NODE_VERSION:
-        description: Node version, or `Auto` to derive it from the PrestaShop version
+        description: Node version, or `Auto` to use the one the core builds its assets with (its setup-env action), else derived from the PrestaShop version
         required: false
         type: string
         default: Auto
@@ -152,6 +152,31 @@ jobs:
           echo "ps_major=$PS_MAJOR" >> "$GITHUB_OUTPUT"
           echo "ps_minor=$PS_MINOR" >> "$GITHUB_OUTPUT"
 
+      # The core builds its assets with the default NODE_VERSION of its setup-env action, a full
+      # version (its docker image installs exactly that one with nvm). Read it where the PR will
+      # run: from the PR head when the PR changes that action, otherwise from the target branch,
+      # which the run rebases or merges onto. Empty when the action has none (1.7.x).
+      - name: Detect the Node version the core builds with
+        id: node
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+          BASE_BRANCH: ${{ steps.pr.outputs.base_branch }}
+        run: |
+          ACTION=.github/actions/setup-env/action.yml
+          if gh api --paginate "repos/${{ inputs.GH_REPOSITORY }}/pulls/${{ inputs.PR_NUMBER }}/files" --jq '.[].filename' | grep -qx "$ACTION"; then
+            SOURCE="PR head"
+            CONTENT=$(cat "$ACTION" 2>/dev/null || true)
+          else
+            SOURCE="$BASE_BRANCH"
+            CONTENT=$(gh api "repos/${{ inputs.GH_REPOSITORY }}/contents/$ACTION?ref=$BASE_BRANCH" -H 'Accept: application/vnd.github.raw' 2>/dev/null || true)
+          fi
+          CORE_NODE=$(printf '%s\n' "$CONTENT" | awk '/^  NODE_VERSION:/ { found = 1 } found && /default:/ { gsub(/["\047]/, "", $2); print $2; exit }')
+          if ! printf '%s' "$CORE_NODE" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+            CORE_NODE=
+          fi
+          echo "Node version of the core setup-env action ($SOURCE): ${CORE_NODE:-none}"
+          echo "core_node=$CORE_NODE" >> "$GITHUB_OUTPUT"
+
       - name: Resolve Auto values, branch key, and version-derived flags
         id: resolve
         env:
@@ -160,6 +185,7 @@ jobs:
           PS_MINOR: ${{ steps.version.outputs.ps_minor }}
           INPUT_PHP_VERSION: ${{ inputs.PHP_VERSION }}
           INPUT_NODE_VERSION: ${{ inputs.NODE_VERSION }}
+          CORE_NODE: ${{ steps.node.outputs.core_node }}
           INPUT_RUNNER_VERSION: ${{ inputs.RUNNER_VERSION }}
         run: |
           # Branch key: the version line under test, used for logs, artifact names and as
@@ -200,7 +226,9 @@ jobs:
           echo "php_version=$PHP" >> "$GITHUB_OUTPUT"
 
           # Node version
-          if [ "$INPUT_NODE_VERSION" = "Auto" ]; then
+          if [ "$INPUT_NODE_VERSION" = "Auto" ] && [ -n "$CORE_NODE" ]; then
+            NODE="$CORE_NODE"
+          elif [ "$INPUT_NODE_VERSION" = "Auto" ]; then
             if [ "$PS_MAJOR" = "1" ]; then
               NODE=14.21.3
             elif [ "$PS_MAJOR" = "8" ]; then
