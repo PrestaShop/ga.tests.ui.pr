@@ -1,0 +1,764 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 46624587473,
+  "run_number": 173,
+  "run_attempt": 1,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "created_at": "2026-12-01T10:14:35Z",
+  "updated_at": "2026-12-01T11:01:06Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43562,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 46,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:30:13Z",
+      "completed_at": "2026-12-01T10:49:12Z",
+      "duration_s": 1139,
+      "failure_kind": "none",
+      "job_id": 142563022962,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022962"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:24:56Z",
+      "duration_s": 600,
+      "failure_kind": "none",
+      "job_id": 142563022667,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022667"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T11:01:04Z",
+      "duration_s": 2768,
+      "failure_kind": "none",
+      "job_id": 142563022655,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022655"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:33:28Z",
+      "completed_at": "2026-12-01T10:51:29Z",
+      "duration_s": 1081,
+      "failure_kind": "none",
+      "job_id": 142563023360,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023360"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:26:08Z",
+      "completed_at": "2026-12-01T10:45:02Z",
+      "duration_s": 1134,
+      "failure_kind": "none",
+      "job_id": 142563023280,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023280"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:36:51Z",
+      "completed_at": "2026-12-01T10:43:25Z",
+      "duration_s": 394,
+      "failure_kind": "none",
+      "job_id": 142563023441,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023441"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:57Z",
+      "completed_at": "2026-12-01T10:40:41Z",
+      "duration_s": 1544,
+      "failure_kind": "none",
+      "job_id": 142563022774,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022774"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:35:51Z",
+      "duration_s": 1255,
+      "failure_kind": "none",
+      "job_id": 142563022791,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022791"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:35:36Z",
+      "completed_at": "2026-12-01T10:47:13Z",
+      "duration_s": 697,
+      "failure_kind": "none",
+      "job_id": 142563022953,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022953"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-01T10:14:57Z",
+      "completed_at": "2026-12-01T11:01:05Z",
+      "duration_s": 2768,
+      "failure_kind": "none",
+      "job_id": 142563022948,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022948"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:36:59Z",
+      "completed_at": "2026-12-01T10:44:40Z",
+      "duration_s": 461,
+      "failure_kind": "none",
+      "job_id": 142563023367,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023367"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:24:59Z",
+      "completed_at": "2026-12-01T10:36:57Z",
+      "duration_s": 718,
+      "failure_kind": "test",
+      "job_id": 142563022979,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022979",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:27:17Z",
+      "duration_s": 741,
+      "failure_kind": "none",
+      "job_id": 142563022855,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022855"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:25:11Z",
+      "duration_s": 615,
+      "failure_kind": "test",
+      "job_id": 142563022750,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022750",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:40:45Z",
+      "completed_at": "2026-12-01T10:48:54Z",
+      "duration_s": 489,
+      "failure_kind": "none",
+      "job_id": 142563022897,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022897"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:36:49Z",
+      "duration_s": 1313,
+      "failure_kind": "none",
+      "job_id": 142563022806,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022806"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:25:46Z",
+      "completed_at": "2026-12-01T10:48:32Z",
+      "duration_s": 1366,
+      "failure_kind": "none",
+      "job_id": 142563023291,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023291"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:57Z",
+      "completed_at": "2026-12-01T10:30:54Z",
+      "duration_s": 957,
+      "failure_kind": "none",
+      "job_id": 142563022846,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022846"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:33:09Z",
+      "completed_at": "2026-12-01T10:44:54Z",
+      "duration_s": 705,
+      "failure_kind": "none",
+      "job_id": 142563022925,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022925"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:30:56Z",
+      "completed_at": "2026-12-01T10:41:39Z",
+      "duration_s": 643,
+      "failure_kind": "none",
+      "job_id": 142563022976,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022976"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:57Z",
+      "completed_at": "2026-12-01T10:20:42Z",
+      "duration_s": 345,
+      "failure_kind": "none",
+      "job_id": 142563022671,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022671"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:25:43Z",
+      "duration_s": 647,
+      "failure_kind": "none",
+      "job_id": 142563022816,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022816"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:55Z",
+      "completed_at": "2026-12-01T10:33:07Z",
+      "duration_s": 1092,
+      "failure_kind": "none",
+      "job_id": 142563022696,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022696"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:35:14Z",
+      "duration_s": 1218,
+      "failure_kind": "test",
+      "job_id": 142563022616,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022616",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:20:10Z",
+      "duration_s": 314,
+      "failure_kind": "test",
+      "job_id": 142563022784,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022784",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:23:44Z",
+      "duration_s": 528,
+      "failure_kind": "test",
+      "job_id": 142563022693,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022693",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:27:43Z",
+      "duration_s": 767,
+      "failure_kind": "test",
+      "job_id": 142563022668,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022668",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:57Z",
+      "completed_at": "2026-12-01T10:26:06Z",
+      "duration_s": 669,
+      "failure_kind": "none",
+      "job_id": 142563022958,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022958"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:30:10Z",
+      "duration_s": 914,
+      "failure_kind": "none",
+      "job_id": 142563022772,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563022772"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:27:20Z",
+      "completed_at": "2026-12-01T10:44:47Z",
+      "duration_s": 1047,
+      "failure_kind": "none",
+      "job_id": 142563023202,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023202"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:25:15Z",
+      "completed_at": "2026-12-01T10:43:01Z",
+      "duration_s": 1066,
+      "failure_kind": "none",
+      "job_id": 142563023279,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023279"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:35:17Z",
+      "completed_at": "2026-12-01T10:58:51Z",
+      "duration_s": 1414,
+      "failure_kind": "none",
+      "job_id": 142563023327,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023327"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:20:13Z",
+      "completed_at": "2026-12-01T10:32:55Z",
+      "duration_s": 762,
+      "failure_kind": "test",
+      "job_id": 142563023398,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023398",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:34:18Z",
+      "completed_at": "2026-12-01T10:51:58Z",
+      "duration_s": 1060,
+      "failure_kind": "none",
+      "job_id": 142563023346,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023346"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-01T10:32:58Z",
+      "completed_at": "2026-12-01T11:01:05Z",
+      "duration_s": 1687,
+      "failure_kind": "none",
+      "job_id": 142563023208,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023208"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:20:45Z",
+      "completed_at": "2026-12-01T10:28:39Z",
+      "duration_s": 474,
+      "failure_kind": "test",
+      "job_id": 142563023614,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023614",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:23:25Z",
+      "duration_s": 509,
+      "failure_kind": "none",
+      "job_id": 142563023175,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023175"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-01T10:35:53Z",
+      "completed_at": "2026-12-01T11:01:03Z",
+      "duration_s": 1510,
+      "failure_kind": "none",
+      "job_id": 142563023401,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023401"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:14:56Z",
+      "completed_at": "2026-12-01T10:25:35Z",
+      "duration_s": 639,
+      "failure_kind": "none",
+      "job_id": 142563023284,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023284"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:37:41Z",
+      "completed_at": "2026-12-01T10:52:04Z",
+      "duration_s": 863,
+      "failure_kind": "none",
+      "job_id": 142563023274,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023274"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:28:41Z",
+      "completed_at": "2026-12-01T10:37:38Z",
+      "duration_s": 537,
+      "failure_kind": "none",
+      "job_id": 142563023450,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023450"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:27:46Z",
+      "completed_at": "2026-12-01T10:53:00Z",
+      "duration_s": 1514,
+      "failure_kind": "none",
+      "job_id": 142563023329,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023329"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-01T10:23:47Z",
+      "completed_at": "2026-12-01T10:35:33Z",
+      "duration_s": 706,
+      "failure_kind": "test",
+      "job_id": 142563023308,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023308",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:25:38Z",
+      "completed_at": "2026-12-01T10:34:16Z",
+      "duration_s": 518,
+      "failure_kind": "none",
+      "job_id": 142563023478,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023478"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-01T10:23:28Z",
+      "completed_at": "2026-12-01T10:33:25Z",
+      "duration_s": 597,
+      "failure_kind": "none",
+      "job_id": 142563023231,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46624587473/job/142563023231"
+    }
+  ]
+}

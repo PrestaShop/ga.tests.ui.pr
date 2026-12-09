@@ -1,0 +1,41 @@
+{
+  "repo": "Hlavtox/ga.tests.ui.pr",
+  "owner": "Hlavtox",
+  "run_id": 47116975078,
+  "run_number": 5,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "created_at": "2026-12-03T13:33:37Z",
+  "updated_at": "2026-12-03T13:40:32Z",
+  "html_url": "https://github.com/Hlavtox/ga.tests.ui.pr/actions/runs/47116975078",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 3,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-03T13:38:54Z",
+      "completed_at": "2026-12-03T13:40:32Z",
+      "duration_s": 98,
+      "failure_kind": "none",
+      "job_id": 144293699273,
+      "job_url": "https://github.com/Hlavtox/ga.tests.ui.pr/actions/runs/47116975078/job/144293699273"
+    }
+  ]
+}

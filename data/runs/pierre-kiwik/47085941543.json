@@ -1,0 +1,2986 @@
+{
+  "repo": "pierre-kiwik/ga.tests.ui.pr",
+  "owner": "pierre-kiwik",
+  "run_id": 47085941543,
+  "run_number": 8,
+  "run_attempt": 1,
+  "workflow": "pr_test.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-03T10:25:44Z",
+  "updated_at": "2026-12-03T11:29:56Z",
+  "html_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 50,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:42:41Z",
+      "completed_at": "2026-12-03T10:59:17Z",
+      "duration_s": 996,
+      "failure_kind": "test",
+      "job_id": 144183803642,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803642",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters",
+          "title": "should go to 'Shop parameters > Contacts > Stores > New Store' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/audit/BO/12_shopParameters.ts",
+          "line": 346
+        },
+        {
+          "suite": "BO - Shop Parameters",
+          "title": "should go to 'Shop parameters > Contacts > Stores > Edit Store' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/audit/BO/12_shopParameters.ts",
+          "line": 359
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 2,
+        "pending": 2
+      }
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:49:17Z",
+      "completed_at": "2026-12-03T10:55:32Z",
+      "duration_s": 375,
+      "failure_kind": "none",
+      "job_id": 144183804262,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804262"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:42:13Z",
+      "completed_at": "2026-12-03T11:25:20Z",
+      "duration_s": 2587,
+      "failure_kind": "none",
+      "job_id": 144183803623,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803623"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:50:00Z",
+      "completed_at": "2026-12-03T11:01:42Z",
+      "duration_s": 702,
+      "failure_kind": "none",
+      "job_id": 144183804282,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804282"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:42:38Z",
+      "duration_s": 813,
+      "failure_kind": "none",
+      "job_id": 144183801191,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801191"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:48:46Z",
+      "completed_at": "2026-12-03T10:52:47Z",
+      "duration_s": 241,
+      "failure_kind": "none",
+      "job_id": 144183804142,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804142"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:48:10Z",
+      "duration_s": 1145,
+      "failure_kind": "none",
+      "job_id": 144183801356,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801356"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:46:13Z",
+      "duration_s": 1028,
+      "failure_kind": "none",
+      "job_id": 144183801565,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801565"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:36:13Z",
+      "duration_s": 428,
+      "failure_kind": "none",
+      "job_id": 144183802904,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802904"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:04Z",
+      "completed_at": "2026-12-03T11:17:37Z",
+      "duration_s": 2913,
+      "failure_kind": "none",
+      "job_id": 144183800459,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183800459"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:36:55Z",
+      "completed_at": "2026-12-03T10:45:07Z",
+      "duration_s": 492,
+      "failure_kind": "test",
+      "job_id": 144183803398,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803398",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:36:51Z",
+      "completed_at": "2026-12-03T10:47:34Z",
+      "duration_s": 643,
+      "failure_kind": "test",
+      "job_id": 144183803360,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803360",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > PRE-TEST: Import file 'customers.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should change the items number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 96
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should click on next",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 103
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 110
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should change the items number to 50 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 117
+        }
+      ],
+      "test_counts": {
+        "passing": 250,
+        "failing": 5,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:41:23Z",
+      "completed_at": "2026-12-03T10:51:52Z",
+      "duration_s": 629,
+      "failure_kind": "test",
+      "job_id": 144183802844,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802844",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:43:44Z",
+      "completed_at": "2026-12-03T10:49:57Z",
+      "duration_s": 373,
+      "failure_kind": "infra",
+      "job_id": 144183803667,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803667"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:46:59Z",
+      "duration_s": 1074,
+      "failure_kind": "test",
+      "job_id": 144183801607,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801607",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should click on 'Add new store' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 163
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should create a store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 172
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should search for the new store and fetch the ID",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/my_prestashop/img/st/0.jpg doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that the main image of the store is a WebP",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 247
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : JPG",
+          "title": "should click on 'Add new store' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 163
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : JPG",
+          "title": "should create a store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 172
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : JPG",
+          "title": "should search for the new store and fetch the ID",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : JPG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/my_prestashop/img/st/0.jpg doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : JPG",
+          "title": "should check that the main image of the store is a WebP",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 247
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > POST-CONDITION : Remove store : PNG",
+          "title": "should filter list by name",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > POST-CONDITION : Remove store : PNG",
+          "title": "should delete store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 328
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > POST-CONDITION : Remove store : JPG",
+          "title": "should filter list by name",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > POST-CONDITION : Remove store : JPG",
+          "title": "should delete store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 743,
+        "failing": 14,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:48:26Z",
+      "duration_s": 1161,
+      "failure_kind": "none",
+      "job_id": 144183800812,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183800812"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:30:09Z",
+      "completed_at": "2026-12-03T10:42:10Z",
+      "duration_s": 721,
+      "failure_kind": "none",
+      "job_id": 144183803047,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803047"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:36:48Z",
+      "duration_s": 463,
+      "failure_kind": "none",
+      "job_id": 144183802307,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802307"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:35:06Z",
+      "completed_at": "2026-12-03T10:43:41Z",
+      "duration_s": 515,
+      "failure_kind": "none",
+      "job_id": 144183802705,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802705"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:48:14Z",
+      "completed_at": "2026-12-03T10:51:19Z",
+      "duration_s": 185,
+      "failure_kind": "none",
+      "job_id": 144183804010,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804010"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:36:17Z",
+      "completed_at": "2026-12-03T10:42:26Z",
+      "duration_s": 369,
+      "failure_kind": "none",
+      "job_id": 144183803400,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803400"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:47:51Z",
+      "completed_at": "2026-12-03T11:00:50Z",
+      "duration_s": 779,
+      "failure_kind": "none",
+      "job_id": 144183803849,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803849"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:41:39Z",
+      "duration_s": 754,
+      "failure_kind": "test",
+      "job_id": 144183801868,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801868",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:48:49Z",
+      "completed_at": "2026-12-03T10:57:58Z",
+      "duration_s": 549,
+      "failure_kind": "test",
+      "job_id": 144183803980,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803980",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:47:36Z",
+      "completed_at": "2026-12-03T10:51:58Z",
+      "duration_s": 262,
+      "failure_kind": "test",
+      "job_id": 144183803499,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803499",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:04Z",
+      "completed_at": "2026-12-03T10:38:17Z",
+      "duration_s": 553,
+      "failure_kind": "test",
+      "job_id": 144183799014,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183799014",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:31:07Z",
+      "completed_at": "2026-12-03T10:36:52Z",
+      "duration_s": 345,
+      "failure_kind": "none",
+      "job_id": 144183802588,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802588"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:44:23Z",
+      "completed_at": "2026-12-03T10:57:50Z",
+      "duration_s": 807,
+      "failure_kind": "none",
+      "job_id": 144183803512,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803512"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:35:02Z",
+      "duration_s": 357,
+      "failure_kind": "infra",
+      "job_id": 144183801115,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801115"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:44:20Z",
+      "duration_s": 915,
+      "failure_kind": "none",
+      "job_id": 144183799625,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183799625"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:48:29Z",
+      "completed_at": "2026-12-03T11:20:49Z",
+      "duration_s": 1940,
+      "failure_kind": "test",
+      "job_id": 144183803541,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803541",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores",
+          "title": "should reset all filters and get number of stores in BO",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Id '1'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Name 'Dade County'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Address '3030 SW 8th St Miami'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by City 'Miami'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by PostCode '33135'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by State 'Florida'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by country 'United States'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Phone '0640636440'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Fax '+33 135999395'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should filter by Status '1'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Filter stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Quick edit stores",
+          "title": "should filter by name 'E Fort Lauderdale'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 204
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Quick edit stores",
+          "title": "should disable first element in grid",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 222
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Quick edit stores",
+          "title": "should enable first element in grid",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/01_filterAndQuickEditStores.ts",
+          "line": 222
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Filter and quick edit stores > Quick edit stores",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO",
+          "title": "should reset all filters and get number of stores in BO",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Create store in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/02_CRUDStores.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Create store in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/02_CRUDStores.ts",
+          "line": 89
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Update store created",
+          "title": "should filter list by name",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Update store created",
+          "title": "should go to edit store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/02_CRUDStores.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Update store created",
+          "title": "should update store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/02_CRUDStores.ts",
+          "line": 120
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Delete store",
+          "title": "should filter list by name",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Create, update and delete Store in BO > Delete store",
+          "title": "should delete store",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/02_CRUDStores.ts",
+          "line": 142
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store",
+          "title": "should reset all filters and get number of stores in BO",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Create 2 stores in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Create 2 stores in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Create 2 stores in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Create 2 stores in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Enable, disable and delete stores with Bulk Actions",
+          "title": "should filter list by name",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 105
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Enable, disable and delete stores with Bulk Actions",
+          "title": "should bulk disable elements in grid",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 130
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Enable, disable and delete stores with Bulk Actions",
+          "title": "should bulk enable elements in grid",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 130
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Enable, disable and delete stores with Bulk Actions",
+          "title": "should delete stores with Bulk Actions and check result",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/03_bulkActionsStores.ts",
+          "line": 144
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Enable/Disable/Delete with Bulk Actions store > Enable, disable and delete stores with Bulk Actions",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Configure contact details",
+          "title": "should fill contact details form",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/04_contactDetails.ts",
+          "line": 71
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Configure contact details",
+          "title": "should check contact details in FO",
+          "error": "AssertionError: expected 'PrestaShopFrance  demo@prestashop.com' to include 'Guillaume EI'",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/04_contactDetails.ts",
+          "line": 90
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Configure contact details",
+          "title": "should back to default contact details information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/04_contactDetails.ts",
+          "line": 115
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores",
+          "title": "should reset all filters and get number of stores in BO",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'id_store' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'sl!name' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'sl!name' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'sl!address1' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'sl!address1' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'city' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'city' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'postcode' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'postcode' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'st!name' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'st!name' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'cl!name' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'city' 'down'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Sort stores",
+          "title": "should sort by 'id_store' 'up'",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°1 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°1 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°2 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°2 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°3 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°3 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°4 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°4 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°5 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°5 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°6 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°6 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°7 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°7 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°8 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°8 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°9 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°9 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°10 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°10 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°11 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°11 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°12 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°12 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°13 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°13 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°14 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°14 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°15 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°15 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°16 in BO",
+          "title": "should go to add new store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Create 16 stores for pagination > Create store n°16 in BO",
+          "title": "should create store and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Paginate stores",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 223
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Paginate stores",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 230
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Paginate stores",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 237
+        },
+        {
+          "suite": "BO - Shop Parameters - Contact : Sort and pagination stores > Pagination stores > Paginate stores",
+          "title": "should change the items number to 50 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/05_contact/02_stores/05_sortAndPagination.ts",
+          "line": 244
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should change the items number to 50 per page\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 59,
+        "failing": 98,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:06Z",
+      "completed_at": "2026-12-03T10:31:05Z",
+      "duration_s": 119,
+      "failure_kind": "test",
+      "job_id": 144183802759,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802759"
+    },
+    {
+      "campaign": "functional:FO:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:41:42Z",
+      "completed_at": "2026-12-03T10:43:43Z",
+      "duration_s": 121,
+      "failure_kind": "test",
+      "job_id": 144183803520,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803520"
+    },
+    {
+      "campaign": "functional:FO:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:47:02Z",
+      "completed_at": "2026-12-03T10:48:43Z",
+      "duration_s": 101,
+      "failure_kind": "test",
+      "job_id": 144183803765,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803765"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:47:32Z",
+      "duration_s": 1107,
+      "failure_kind": "test",
+      "job_id": 144183800052,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183800052",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:38:20Z",
+      "completed_at": "2026-12-03T10:48:47Z",
+      "duration_s": 627,
+      "failure_kind": "none",
+      "job_id": 144183803691,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803691"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T11:14:20Z",
+      "duration_s": 2715,
+      "failure_kind": "none",
+      "job_id": 144183800641,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183800641"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:41:20Z",
+      "duration_s": 735,
+      "failure_kind": "test",
+      "job_id": 144183802239,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183802239",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:47:02Z",
+      "completed_at": "2026-12-03T10:52:43Z",
+      "duration_s": 341,
+      "failure_kind": "none",
+      "job_id": 144183803469,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803469"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:29:05Z",
+      "completed_at": "2026-12-03T10:52:49Z",
+      "duration_s": 1424,
+      "failure_kind": "none",
+      "job_id": 144183801152,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183801152"
+    },
+    {
+      "campaign": "functional:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:45:10Z",
+      "completed_at": "2026-12-03T10:46:59Z",
+      "duration_s": 109,
+      "failure_kind": "test",
+      "job_id": 144183803614,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803614"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:51:55Z",
+      "completed_at": "2026-12-03T11:29:55Z",
+      "duration_s": 2280,
+      "failure_kind": "test",
+      "job_id": 144183804202,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804202",
+      "failing_tests": [
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should filter store by ID",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should go to edit store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 469
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's name language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 479
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's name language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 487
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's address 1 language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 495
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's address 1 language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 503
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's address 2 language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 511
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's address 2 language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 519
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's postcode",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 527
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's city",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 535
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's country",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 544
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's state",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 553
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's latitude",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 561
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's longitude",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 569
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's phone",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 577
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's fax",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 585
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's email",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 593
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store is active",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 601
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's monday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's monday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's tuesday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's tuesday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's wednesday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's wednesday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's thursday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's thursday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's friday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's friday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's saturday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's saturday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's sunday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 620
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should check store's sunday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 637
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : POST > Endpoint : api/stores - Method : POST - Check On BO",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should filter store by ID",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should go to edit store page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 809
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's name language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 819
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's name language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 827
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's address 1 language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 835
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's address 1 language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 843
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's address 2 language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 851
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's address 2 language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 859
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's postcode",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 867
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's city",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 875
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's country",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 883
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's state",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 891
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's latitude",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 899
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's longitude",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 907
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's phone",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 915
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's fax",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 923
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's email",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 931
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store is active",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 939
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's monday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's monday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's tuesday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's tuesday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's wednesday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's wednesday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's thursday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's thursday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's friday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's friday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's saturday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's saturday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's sunday hours language 1",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 962
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should check store's sunday hours language 2",
+          "error": "locator.inputValue: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/WS/04_storesCRUD.ts",
+          "line": 984
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : PUT > Endpoint : api/stores - Method : PUT - Check On BO",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : DELETE",
+          "title": "should filter store by ID",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "WS - Stores : CRUD > Stores : CRUD > Endpoint : api/stores - Method : DELETE",
+          "title": "should reset all filters",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 512,
+        "failing": 68,
+        "pending": 3
+      }
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:48:37Z",
+      "completed_at": "2026-12-03T10:59:11Z",
+      "duration_s": 634,
+      "failure_kind": "none",
+      "job_id": 144183803893,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803893"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:42:29Z",
+      "completed_at": "2026-12-03T10:49:14Z",
+      "duration_s": 405,
+      "failure_kind": "none",
+      "job_id": 144183803309,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803309"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:51:21Z",
+      "completed_at": "2026-12-03T11:10:18Z",
+      "duration_s": 1137,
+      "failure_kind": "none",
+      "job_id": 144183803816,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803816"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:47:36Z",
+      "completed_at": "2026-12-03T10:55:07Z",
+      "duration_s": 451,
+      "failure_kind": "test",
+      "job_id": 144183804112,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183804112",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T10:43:47Z",
+      "completed_at": "2026-12-03T10:47:48Z",
+      "duration_s": 241,
+      "failure_kind": "none",
+      "job_id": 144183803839,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803839"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:25:49Z",
+      "completed_at": "2026-12-03T10:58:16Z",
+      "duration_s": 1947,
+      "failure_kind": "test",
+      "job_id": 144181890715,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144181890715",
+      "failing_tests": [
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Install theme' be finished",
+          "error": "Fail to finish the step Install theme",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Install fixtures' be finished",
+          "error": "Fail to finish the step Install fixtures",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Post installation scripts' be finished",
+          "error": "Fail to finish the step Post installation scripts",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation be successful",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 219
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should go to FO and check that Prestashop logo exists",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 228
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should reset all filters and get number of orders",
+          "error": "AssertionError: expected +0 to be above +0",
+          "file": "campaigns/sanity/02_ordersBO/01_filterOrders.ts",
+          "line": 65
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'id_order' and check the result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'reference' and check the result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'osname' and check the result",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should go to the first order page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/02_ordersBO/02_editOrder.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should modify the product quantity and check the validation",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should modify the order status and check the validation",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/02_ordersBO/02_editOrder.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should get number of products",
+          "error": "AssertionError: expected +0 to be above +0",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 68
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'id_product' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'product_name' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'reference' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'category' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'price' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'quantity' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'active' and check result",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 114
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 147
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 156
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 189
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should create product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 126
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should create combinations and check generate combinations button",
+          "error": "AssertionError: expected 'Generate combinations' to equal 'Generate 4 combinations'",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 136
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should click on generate combinations button",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check that combinations generation modal is closed",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should save the product",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 156
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should preview product",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 198
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 207
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should add combinations and check generate combinations button",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 214
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should click on generate combinations button",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 224
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check that combinations generation modal is closed",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should save the product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 238
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 246
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 257
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 287
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should create virtual product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 115
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 133
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 148
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 201
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Create product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should click on 'Go to catalog' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should filter list by 'Reference' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 120
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should click on delete product button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should delete product",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 139
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create first product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should click on 'New product' button and check new product modal",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should choose 'Standard product'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should create product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should click on 'Go to catalog' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 149
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should filter list by 'Name' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should select the 2 products",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should click on bulk actions button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should bulk delete products",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should close progress modal",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should check and get the products number",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/01_filterProducts.ts",
+          "line": 49
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should filter products by the category 'Accessories' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should filter products by the subcategory 'Stationery' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Check the Product page > Catalog FO: Check products from catalog",
+          "title": "should go to the first product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/02_checkProduct.ts",
+          "line": 48
+        },
+        {
+          "suite": "FO - Catalog : Check the Product page > Catalog FO: Check products from catalog",
+          "title": "should check the product page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/02_checkProduct.ts",
+          "line": 57
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should go to the first product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 54
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should add product to cart and check that the number of products was updated in cart header",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should go to the second product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 81
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should add product to cart and check that the number of products was updated in cart header",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should check the first product details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 100
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should check the second product details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 111
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should get the ATI price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should get the product number and check that is equal to 2",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should edit the quantity of the first product ordered",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 140
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should edit the quantity of the second product ordered",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 154
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should sign In in FO with default account",
+          "error": "Customer is not connected in FO",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 64
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should quick view the first product",
+          "error": "locator.hover: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should add first product to cart and Proceed to checkout",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should check the cart details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should proceed to checkout and check Step Address",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 113
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should validate Step Address and go to Delivery Step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 128
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should validate Step Delivery and go to Payment Step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 135
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should Pay by back wire and confirm order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 68,
+        "failing": 98,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:46:17Z",
+      "completed_at": "2026-12-03T10:48:35Z",
+      "duration_s": 138,
+      "failure_kind": "test",
+      "job_id": 144183803742,
+      "job_url": "https://github.com/pierre-kiwik/ga.tests.ui.pr/actions/runs/47085941543/job/144183803742"
+    }
+  ]
+}

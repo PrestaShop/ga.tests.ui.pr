@@ -1,0 +1,3602 @@
+{
+  "repo": "tommygood/ga.tests.ui.pr",
+  "owner": "tommygood",
+  "run_id": 47551715927,
+  "run_number": 3,
+  "run_attempt": 1,
+  "workflow": "pr_test.yml",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "created_at": "2026-12-05T18:06:30Z",
+  "updated_at": "2026-12-05T18:32:03Z",
+  "html_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 50,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741500,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741500"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741381,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741381"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:11:35Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1227,
+      "failure_kind": "none",
+      "job_id": 145773741648,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741648"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1324,
+      "failure_kind": "none",
+      "job_id": 145773741363,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741363"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773740571,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740571"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:25:35Z",
+      "duration_s": 939,
+      "failure_kind": "test",
+      "job_id": 145773741420,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741420",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 51
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should go to 'Advanced Parameters > API Client' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should check that no records found",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should go to add New API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 77
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should create API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 86
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should go to edit API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should edit API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : CRUD > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should delete API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/01_CRUD.ts",
+          "line": 127
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 50
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should go to 'Advanced Parameters > API Client' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should check that no records found",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 69
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should go to add New API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 76
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should create API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 85
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should copy client secret",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 95
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should reload page",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 110
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should return to the list",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - API Client : Add API Client > BO - Advanced Parameter - API Client : CRUD",
+          "title": "should delete API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/02_addAPIClient.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > Create an API Client",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > Create an API Client",
+          "title": "should go to 'Advanced Parameters > API Client' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > Create an API Client",
+          "title": "should check that no records found",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > Create an API Client",
+          "title": "should go to add New API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > Create an API Client",
+          "title": "should create API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 62
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should go to 'Advanced Parameters > API Client' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should go to edit API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 81
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should edit API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 90
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should check information",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should disable the application",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 112
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should return to the list",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should check list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 139
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should go to edit API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 146
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should enable the application",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should check information",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should return to the list",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should check list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should go to edit API Client page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should regenerate the client secret",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should copy client secret",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 210
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should reload page",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 225
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should return to the list",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameter - Authorization Server : Edit API Client > BO - Advanced Parameter - API Client : Edit API Client",
+          "title": "should delete API Client",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/12_adminAPI/03_editAPIClient.ts",
+          "line": 244
+        }
+      ],
+      "test_counts": {
+        "passing": 1,
+        "failing": 41,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741068,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741068"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1324,
+      "failure_kind": "none",
+      "job_id": 145773740963,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740963"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741546,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741546"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:55Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773740429,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740429"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:26:56Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 304,
+      "failure_kind": "none",
+      "job_id": 145773741639,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741639"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:12:24Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1177,
+      "failure_kind": "none",
+      "job_id": 145773741683,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741683"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:10:59Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1261,
+      "failure_kind": "none",
+      "job_id": 145773741516,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741516"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:26:54Z",
+      "duration_s": 1018,
+      "failure_kind": "test",
+      "job_id": 145773741403,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741403",
+      "failing_tests": [
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/01_enableDisableDemoMode.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should enable demo mode and check stats",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should disable demo mode and check stats",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/01_enableDisableDemoMode.ts",
+          "line": 53
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should go to 'Customer Service > Merchandise Returns' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should enable merchandise returns",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/customerService/merchandiseReturns/index.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 95
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should click on Active shopping carts link and check shopping carts page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go back to dashboard page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should get the number of active shopping carts",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 126
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to login page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should sign in with default customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 145
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should add product to cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to delivery step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 169
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to payment step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 180
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should choose payment method and confirm the order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'reload')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should check the number of active shopping carts",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should get Orders number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 220
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should click on Orders link and check Orders page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 226
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should change the first order status to Processing in progress",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 235
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 242
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should check Orders number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 251
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should get Return/Exchange number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should click on Return/Exchange link and check merchandise returns page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 266
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to orders page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should change the first order status to Delivered",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 288
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 295
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 304
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to account page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 314
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to 'Order history and details' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 323
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to the first order in the list and check the existence of order return form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 332
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should create a merchandise return",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 341
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should close the FO page and go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should check Return/Exchange number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 360
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Abandoned carts",
+          "title": "should check Abandoned carts number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 369
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Abandoned carts",
+          "title": "should click on Abandoned carts link and check Shopping carts page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 376
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 387
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should get out of stock products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 396
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should click on Out of stock products link and check Monitoring page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 402
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go to 'Catalog > Products' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should click on 'New product' button and check new product modal",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 425
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should choose 'Standard product' and go to new product page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 432
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should create out of stock product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 442
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 449
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should check out of stock products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 458
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should get new message number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 469
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should click on New messages link and check Customer service page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 475
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should view my store",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 484
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should to contact us page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 494
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should send message to customer service",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 503
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 512
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 521
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should check the number of new messages",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 530
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check Product reviews",
+          "title": "should get the number of product reviews",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 539
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check Product reviews",
+          "title": "should click on Products reviews link and check Product comments page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 546
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 558
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of customers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 567
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of new subscriptions",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 573
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of total subscribers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 579
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should click on New customers link and check Customers page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 586
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should create new customer and enable newsletter status",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 595
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 606
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should check the number of new customers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 615
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should check the number of new subscriptions",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 624
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should click on new subscriptions link and check Stats page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 631
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 640
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should check the number of total subscribers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 651
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should click on Total subscribers link and check Newsletter subscription page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 658
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 667
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should get the number of visits",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 680
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should click on Visits link and check Stats page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 686
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 695
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Traffic Sources",
+          "title": "should check traffic sources",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should click on configure link",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 720
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 727
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 737
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should reset the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 756
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 766
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should go 'Customers > Customers' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should filter list by customer email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should delete customer and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should reset filter and check the number of customers",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should go to 'Catalog > Products' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should click on delete product button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should delete product",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Tasty Plastic Chicken'",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should go to 'Customer Service > Merchandise Returns' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should disable merchandise returns",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/customerService/merchandiseReturns/index.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should check the title of Recent orders tab",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should click on details icon of the first row and check Order details page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 50
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should go back to dashboard page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 59
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Best sellers tab",
+          "title": "should click on best sellers tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Best sellers tab",
+          "title": "should check that the best sellers table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Most viewed tab",
+          "title": "should click on most viewed tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 88
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Most viewed tab",
+          "title": "should check that the most viewed table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 98
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Top searches tab",
+          "title": "should check top searchers tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 106
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Top searches tab",
+          "title": "should check that the top searchers table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 116
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should click on configure link",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should change value to 5 and check all tabs",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 131
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should click on configure link",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should change value to 10 and check all tabs",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 162
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 37
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should open the help side bar and check the document title",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should close the help side bar",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 53
+        }
+      ],
+      "test_counts": {
+        "passing": 0,
+        "failing": 112,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773740486,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740486"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1324,
+      "failure_kind": "none",
+      "job_id": 145773741155,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741155"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741362,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741362"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741568,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741568"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741368,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741368"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:19:13Z",
+      "duration_s": 557,
+      "failure_kind": "test",
+      "job_id": 145773741506,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741506",
+      "failing_tests": [
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should go to 'Advanced Parameters > E-mail' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should fill the smtp parameters form fields",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/email.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should reset all filters and get number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should go to add new employee page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 105
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should create employee and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 114
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should logout from BO",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO login page and use password reminder link",
+          "title": "should check if reset password mail is in mailbox",
+          "error": "TypeError: Cannot read properties of undefined (reading 'subject')",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 162
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should filter list of employees by email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 181
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should delete employee",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 195
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should reset filter and check the number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should go to 'Advanced Parameters > E-mail' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should reset parameters",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/email.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Login in BO",
+          "title": "should enter a valid credentials",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - logout : log out from BO",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/03_logout.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - logout : log out from BO",
+          "title": "should logout from BO",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 16,
+        "failing": 21,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741571,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741571"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741592,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741592"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:55Z",
+      "completed_at": "2026-12-05T18:32:00Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773740445,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740445"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741446,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741446"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:31:27Z",
+      "completed_at": "2026-12-05T18:31:55Z",
+      "duration_s": 28,
+      "failure_kind": "none",
+      "job_id": 145773741789,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741789"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773740552,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740552"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:31:26Z",
+      "duration_s": 1290,
+      "failure_kind": "test",
+      "job_id": 145773741698,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741698",
+      "failing_tests": [
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/10_payment/01_paymentMethods/01_configureModuleLink.ts",
+          "line": 45
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should go to 'Payment > Payment Methods' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should click on the Configure button for \"Bank transfer\"",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/10_payment/01_paymentMethods/01_configureModuleLink.ts",
+          "line": 69
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should fill required fields for \"Bank transfer\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/01_paymentMethods/01_configureModuleLink.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should return to 'Payment > Payment Methods' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should click on the Configure button for \"Payments by check\"",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/10_payment/01_paymentMethods/01_configureModuleLink.ts",
+          "line": 109
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should fill required fields for \"Payments by check\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/01_paymentMethods/01_configureModuleLink.ts",
+          "line": 120
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Configure module link",
+          "title": "should return to 'Payment > Payment Methods' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Wire payment",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Wire payment",
+          "title": "should go to 'Modules > Module Manager' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Wire payment",
+          "title": "should search the module 'Wire payment'",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Wire payment",
+          "title": "should reset the module 'Wire payment'",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Payments by check",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Payments by check",
+          "title": "should go to 'Modules > Module Manager' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Payments by check",
+          "title": "should search the module 'Payments by check'",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payments - Payment methods: Configure module link > Reset module Payments by check",
+          "title": "should reset the module 'Payments by check'",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 41
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should go to 'Payment > Preferences' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should uncheck the euro currency for 'ps_wirepayment'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should create the order and go to payment step",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 127
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should check the euro currency for 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should create the order and go to payment step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should check the 'ps_wirepayment' payment module",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 118
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should uncheck the euro currency for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should create the order and go to payment step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should check the euro currency for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should create the order and go to payment step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should check the 'ps_checkpayment' payment module",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 118
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure currency restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/01_currencyRestrictions.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 51
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should create customer n°1 and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 93
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Create two customers in visitor and guest groups",
+          "title": "should create customer n°2 and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 93
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO",
+          "title": "should go to 'Payment > Preferences' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should uncheck 'ps_wirepayment'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should login and go to address step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 229
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should create address then continue to delivery step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 294
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should uncheck 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should check 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should check 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Visitor' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should uncheck 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should login and go to address step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 229
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should create address then continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should uncheck 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should check 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should check 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Guest' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should uncheck 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should login and go to address step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 229
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should uncheck 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should check 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should check 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 261
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Configure group restrictions and check in FO > Configure 'Customer' group restrictions then check in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 292
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Delete the two created customers",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Delete the two created customers",
+          "title": "should filter list by email",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 326
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Delete the two created customers",
+          "title": "should delete customer n°1",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Delete the two created customers",
+          "title": "should filter list by email",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 326
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure group restrictions > Delete the two created customers",
+          "title": "should delete customer n°2",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/02_groupRestrictions.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 41
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should go to 'Payment > Preferences' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should uncheck the France country for 'ps_wirepayment'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should add the first product to the cart and checkout",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should login and go to address step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 113
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to delivery step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 146
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should check the France country for 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should add the first product to the cart and checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 144
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should uncheck the France country for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should add the first product to the cart and checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 144
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should check the France country for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should add the first product to the cart and checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure country restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/03_countryRestrictions.ts",
+          "line": 144
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 73
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should go to 'Payment > Preferences' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should uncheck free prestashop carrier for 'ps_wirepayment'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to delivery step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 151
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should check free prestashop carrier for 'ps_wirepayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 151
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 163
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should uncheck free prestashop carrier for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 151
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 163
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should check free prestashop carrier for 'ps_checkpayment'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should add the first product to the cart and proceed to checkout",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to delivery step",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should continue to payment step and check the existence of payment method",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForLoadState')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 151
+        },
+        {
+          "suite": "BO - Payment - Preferences : Configure carrier restrictions and check FO > Configure carrier restrictions",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/10_payment/02_preferences/04_carrierRestrictions.ts",
+          "line": 163
+        }
+      ],
+      "test_counts": {
+        "passing": 8,
+        "failing": 177,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:14:34Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1048,
+      "failure_kind": "none",
+      "job_id": 145773741677,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741677"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773740701,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740701"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741126,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741126"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741302,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741302"
+    },
+    {
+      "campaign": "functional:FO:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:12:20Z",
+      "completed_at": "2026-12-05T18:14:32Z",
+      "duration_s": 132,
+      "failure_kind": "test",
+      "job_id": 145773741700,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741700"
+    },
+    {
+      "campaign": "functional:FO:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:12:18Z",
+      "duration_s": 142,
+      "failure_kind": "test",
+      "job_id": 145773741405,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741405"
+    },
+    {
+      "campaign": "functional:FO:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:11:33Z",
+      "duration_s": 97,
+      "failure_kind": "test",
+      "job_id": 145773741305,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741305"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773740837,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740837"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:12:17Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1185,
+      "failure_kind": "none",
+      "job_id": 145773741658,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741658"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773740982,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740982"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:55Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773740563,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740563"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741563,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741563"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773740452,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773740452"
+    },
+    {
+      "campaign": "functional:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:12:14Z",
+      "duration_s": 138,
+      "failure_kind": "test",
+      "job_id": 145773741594,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741594"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:19:15Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 767,
+      "failure_kind": "none",
+      "job_id": 145773741740,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741740"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:26:20Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 341,
+      "failure_kind": "none",
+      "job_id": 145773741633,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741633"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:01Z",
+      "duration_s": 1325,
+      "failure_kind": "none",
+      "job_id": 145773741456,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741456"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:25:37Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 385,
+      "failure_kind": "none",
+      "job_id": 145773741718,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741718"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 145773741421,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741421"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:26:18Z",
+      "duration_s": 982,
+      "failure_kind": "test",
+      "job_id": 145773741422,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741422",
+      "failing_tests": [
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 69
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > SETUP",
+          "title": "should go to cart rule page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > SETUP > Create a percentage cart rule",
+          "title": "should go to new cart rule page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 93
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > SETUP > Create a percentage cart rule",
+          "title": "should create new cart rule",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 102
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > SETUP > Change terms and conditions setting no",
+          "title": "should go to 'Shop Parameters > Order Settings' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > SETUP > Change terms and conditions setting no",
+          "title": "should change the terms and conditions back to disabled",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 124
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should go to FO page",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 138
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should quick view the first product",
+          "error": "locator.hover: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 147
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should add product to cart and Proceed to checkout",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 156
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should add our discount code and check that the total price is 0",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 166
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should go to checkout process",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 175
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should fill personal information as a guest",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 184
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should fill address form and go to delivery step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should go to last step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 199
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should contain no payment needed text",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 206
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should check that complete order button is enabled",
+          "error": "Confirm button visible",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 214
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > Place an order with discounts in FO",
+          "title": "should complete the order",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > CLEANUP",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 240
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > CLEANUP > Delete created cart rules",
+          "title": "should go to cart rules page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > CLEANUP > Delete created cart rules",
+          "title": "should delete our 100% cart rules",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > CLEANUP > Change terms and conditions setting back to yes",
+          "title": "should go to 'Shop Parameters > Order Settings' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Checkout: Create 100% discount with free shipping discount code > CLEANUP > Change terms and conditions setting back to yes",
+          "title": "should change the terms and conditions back to enabled",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/regression/checkout/100PercentDiscount_FO.ts",
+          "line": 285
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 108
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Create cart rules",
+          "title": "should go to cart rule page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Create cart rules > Create a percentage cart rule",
+          "title": "should go to new cart rule page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 129
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Create cart rules > Create a percentage cart rule",
+          "title": "should create new cart rule",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 138
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Create cart rules > Create a gift cart rule",
+          "title": "should go to new cart rule page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 147
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Create cart rules > Create a gift cart rule",
+          "title": "should create new cart rule",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 156
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Change currency precision",
+          "title": "should go to localization page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Change currency precision",
+          "title": "should go to currencies page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 180
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Change currency precision",
+          "title": "should filter by iso code 'EUR'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 190
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Change currency precision",
+          "title": "should go to edit currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 200
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Change currency precision",
+          "title": "should set precision to 3",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 210
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should go to FO page",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 219
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should go to login page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should sign in with default customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 238
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should add product to cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 248
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should add percent discount and check that the discount was added",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 263
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should add free gift discount and check that the discount was added",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 273
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should check order total price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Place an order with discounts in FO",
+          "title": "should confirm the order",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 292
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in orders page",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 318
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in orders page",
+          "title": "should go to orders page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in orders page",
+          "title": "should check order total price",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 339
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database",
+          "title": "should go to sql manager page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Create new SQL query to get last order total price",
+          "title": "should go to 'New SQL query' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 365
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Create new SQL query to get last order total price",
+          "title": "should create new SQL query",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 376
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Check last order total price in database",
+          "title": "should filter list by name",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 386
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Check last order total price in database",
+          "title": "should click on view button",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 395
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Check last order total price in database",
+          "title": "should check order discount in database",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 405
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Check order total price with precision in database > Check last order total price in database",
+          "title": "should check last order total price",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 413
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Reset currency precision",
+          "title": "should go to localization page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Reset currency precision",
+          "title": "should go to currencies page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 443
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Reset currency precision",
+          "title": "should filter by iso code 'EUR'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 453
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Reset currency precision",
+          "title": "should go to edit currency page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 463
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Reset currency precision",
+          "title": "should reset currency precision",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 473
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Delete created cart rules",
+          "title": "should go to cart rules page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Delete created cart rules",
+          "title": "should bulk delete cart rules",
+          "error": "TypeError: Cannot read properties of undefined (reading 'once')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 495
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Delete SQL query",
+          "title": "should go to 'SQL Manager' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Delete SQL query",
+          "title": "should filter list by name",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 518
+        },
+        {
+          "suite": "Regression - Currencies: Change currency precision and check orders total price in FO, BO and database > Reset currency precision and delete created data > Delete SQL query",
+          "title": "should delete SQL query",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/regression/currencies/computingPrecision_FO.ts",
+          "line": 527
+        },
+        {
+          "suite": "Regression : Access to Module catalog is denied with neither left menu and Url",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/regression/menu/deniedAccessToModuleCatalogPage.ts",
+          "line": 39
+        },
+        {
+          "suite": "Regression : Access to Module catalog is denied with neither left menu and Url",
+          "title": "should go check that `Module Catalog` on left menu is not visible",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "Regression : Access to Module catalog is denied with neither left menu and Url",
+          "title": "should trigger a not found alert when accessing by legacy url",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 1,
+        "failing": 64,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-05T18:06:34Z",
+      "completed_at": "2026-12-05T18:32:02Z",
+      "duration_s": 1528,
+      "failure_kind": "none",
+      "job_id": 145772695038,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145772695038"
+    },
+    {
+      "campaign": "sanity:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:09:56Z",
+      "completed_at": "2026-12-05T18:12:22Z",
+      "duration_s": 146,
+      "failure_kind": "test",
+      "job_id": 145773741316,
+      "job_url": "https://github.com/tommygood/ga.tests.ui.pr/actions/runs/47551715927/job/145773741316"
+    }
+  ]
+}

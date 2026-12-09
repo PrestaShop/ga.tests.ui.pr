@@ -1,0 +1,55 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 46908398129,
+  "run_number": 4,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-02T14:55:54Z",
+  "updated_at": "2026-12-02T15:05:04Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46908398129",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 3,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T15:00:19Z",
+      "completed_at": "2026-12-02T15:05:03Z",
+      "duration_s": 284,
+      "failure_kind": "test",
+      "job_id": 143559895895,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46908398129/job/143559895895",
+      "failing_tests": [
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Traffic Sources",
+          "title": "should check traffic sources",
+          "error": "AssertionError: expected [ 'Direct link', 'prestashop.com' ] to have the same members as [ 'Direct link', 'prestashop.com', 'localhost' ]",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 709
+        }
+      ],
+      "test_counts": {
+        "passing": 111,
+        "failing": 1,
+        "pending": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "repo": "LameuleFR/ga.tests.ui.pr",
+  "owner": "LameuleFR",
+  "run_id": 47322294440,
+  "run_number": 40,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-04T11:07:26Z",
+  "updated_at": "2026-12-04T11:15:52Z",
+  "html_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/47322294440",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 3,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-04T11:12:02Z",
+      "completed_at": "2026-12-04T11:15:51Z",
+      "duration_s": 229,
+      "failure_kind": "none",
+      "job_id": 145006968745,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/47322294440/job/145006968745"
+    }
+  ]
+}

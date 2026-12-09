@@ -1,0 +1,41 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 47307999432,
+  "run_number": 5,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-04T09:35:49Z",
+  "updated_at": "2026-12-04T09:44:15Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/47307999432",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 3,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-04T09:40:05Z",
+      "completed_at": "2026-12-04T09:44:14Z",
+      "duration_s": 249,
+      "failure_kind": "none",
+      "job_id": 144958019011,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/47307999432/job/144958019011"
+    }
+  ]
+}

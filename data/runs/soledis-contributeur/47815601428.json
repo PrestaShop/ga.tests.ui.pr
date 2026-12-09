@@ -1,0 +1,1028 @@
+{
+  "repo": "soledis-contributeur/ga.tests.ui.pr",
+  "owner": "soledis-contributeur",
+  "run_id": 47815601428,
+  "run_number": 31,
+  "run_attempt": 2,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-07T12:00:15Z",
+  "updated_at": "2026-12-07T13:31:30Z",
+  "html_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428",
+  "is_security": false,
+  "aborted": false,
+  "final": false,
+  "pr_number": 43799,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 92,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:52Z",
+      "completed_at": "2026-12-07T12:19:53Z",
+      "duration_s": 1141,
+      "failure_kind": "none",
+      "job_id": 146617206042,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206042"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:09:18Z",
+      "duration_s": 505,
+      "failure_kind": "none",
+      "job_id": 146617206018,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206018"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:48:11Z",
+      "duration_s": 2838,
+      "failure_kind": "none",
+      "job_id": 146617206012,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206012"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:17:00Z",
+      "completed_at": "2026-12-07T12:31:59Z",
+      "duration_s": 899,
+      "failure_kind": "none",
+      "job_id": 146617206289,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206289"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:12:46Z",
+      "completed_at": "2026-12-07T12:31:26Z",
+      "duration_s": 1120,
+      "failure_kind": "none",
+      "job_id": 146617206417,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206417"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:56Z",
+      "completed_at": "2026-12-07T12:07:06Z",
+      "duration_s": 370,
+      "failure_kind": "none",
+      "job_id": 146617206281,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206281"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:27:02Z",
+      "duration_s": 1569,
+      "failure_kind": "none",
+      "job_id": 146617205983,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617205983"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:52Z",
+      "completed_at": "2026-12-07T12:19:22Z",
+      "duration_s": 1110,
+      "failure_kind": "none",
+      "job_id": 146617205977,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617205977"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:11:58Z",
+      "duration_s": 665,
+      "failure_kind": "none",
+      "job_id": 146617206157,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206157"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:11:34Z",
+      "completed_at": "2026-12-07T13:00:09Z",
+      "duration_s": 2915,
+      "failure_kind": "none",
+      "job_id": 146617206210,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206210"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:17:32Z",
+      "completed_at": "2026-12-07T12:24:52Z",
+      "duration_s": 440,
+      "failure_kind": "none",
+      "job_id": 146617206431,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206431"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:12:43Z",
+      "duration_s": 710,
+      "failure_kind": "test",
+      "job_id": 146617206175,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206175",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:13:53Z",
+      "duration_s": 780,
+      "failure_kind": "none",
+      "job_id": 146617206144,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206144"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:20:48Z",
+      "completed_at": "2026-12-07T12:31:00Z",
+      "duration_s": 612,
+      "failure_kind": "test",
+      "job_id": 146617206076,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206076",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:08:26Z",
+      "duration_s": 453,
+      "failure_kind": "none",
+      "job_id": 146617206215,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206215"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:08:29Z",
+      "completed_at": "2026-12-07T12:27:09Z",
+      "duration_s": 1120,
+      "failure_kind": "none",
+      "job_id": 146617206023,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206023"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:23:08Z",
+      "duration_s": 1335,
+      "failure_kind": "none",
+      "job_id": 146617206362,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206362"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:16:57Z",
+      "duration_s": 964,
+      "failure_kind": "none",
+      "job_id": 146617206122,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206122"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:27:04Z",
+      "completed_at": "2026-12-07T12:38:29Z",
+      "duration_s": 685,
+      "failure_kind": "none",
+      "job_id": 146617206446,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206446"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:07:09Z",
+      "completed_at": "2026-12-07T12:18:43Z",
+      "duration_s": 694,
+      "failure_kind": "none",
+      "job_id": 146617206134,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206134"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:07:53Z",
+      "duration_s": 420,
+      "failure_kind": "none",
+      "job_id": 146617205984,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617205984"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:13:05Z",
+      "duration_s": 732,
+      "failure_kind": "none",
+      "job_id": 146617206084,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206084"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:52Z",
+      "completed_at": "2026-12-07T12:20:45Z",
+      "duration_s": 1193,
+      "failure_kind": "none",
+      "job_id": 146617205997,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617205997"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:11:31Z",
+      "duration_s": 638,
+      "failure_kind": "test",
+      "job_id": 146617206085,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206085",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:18:39Z",
+      "completed_at": "2026-12-07T12:27:02Z",
+      "duration_s": 503,
+      "failure_kind": "test",
+      "job_id": 146617206154,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206154",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:24:54Z",
+      "completed_at": "2026-12-07T12:32:51Z",
+      "duration_s": 477,
+      "failure_kind": "test",
+      "job_id": 146617206031,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206031",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:07:55Z",
+      "completed_at": "2026-12-07T12:21:16Z",
+      "duration_s": 801,
+      "failure_kind": "test",
+      "job_id": 146617206059,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206059",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:12:53Z",
+      "duration_s": 720,
+      "failure_kind": "none",
+      "job_id": 146617206160,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206160"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:54Z",
+      "completed_at": "2026-12-07T12:18:36Z",
+      "duration_s": 1062,
+      "failure_kind": "none",
+      "job_id": 146617206194,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206194"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:12:01Z",
+      "completed_at": "2026-12-07T12:29:33Z",
+      "duration_s": 1052,
+      "failure_kind": "none",
+      "job_id": 146617206296,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206296"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:18:40Z",
+      "completed_at": "2026-12-07T12:36:23Z",
+      "duration_s": 1063,
+      "failure_kind": "none",
+      "job_id": 146617206396,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206396"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:13:08Z",
+      "completed_at": "2026-12-07T12:33:03Z",
+      "duration_s": 1195,
+      "failure_kind": "none",
+      "job_id": 146617206371,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206371"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:19:25Z",
+      "completed_at": "2026-12-07T12:30:10Z",
+      "duration_s": 645,
+      "failure_kind": "test",
+      "job_id": 146617206286,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206286",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:21:19Z",
+      "completed_at": "2026-12-07T12:38:20Z",
+      "duration_s": 1021,
+      "failure_kind": "none",
+      "job_id": 146617206414,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206414"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:13:56Z",
+      "completed_at": "2026-12-07T13:08:43Z",
+      "duration_s": 3287,
+      "failure_kind": "none",
+      "job_id": 146617206250,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206250"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:12:55Z",
+      "completed_at": "2026-12-07T12:22:52Z",
+      "duration_s": 597,
+      "failure_kind": "test",
+      "job_id": 146617206403,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206403",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:19:56Z",
+      "completed_at": "2026-12-07T12:29:50Z",
+      "duration_s": 594,
+      "failure_kind": "none",
+      "job_id": 146617206398,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206398"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:53Z",
+      "completed_at": "2026-12-07T12:30:43Z",
+      "duration_s": 1790,
+      "failure_kind": "none",
+      "job_id": 146617206299,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206299"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:09:21Z",
+      "completed_at": "2026-12-07T12:18:37Z",
+      "duration_s": 556,
+      "failure_kind": "none",
+      "job_id": 146617206315,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206315"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:00:52Z",
+      "completed_at": "2026-12-07T12:17:29Z",
+      "duration_s": 997,
+      "failure_kind": "none",
+      "job_id": 146617206261,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206261"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:22:55Z",
+      "completed_at": "2026-12-07T12:33:27Z",
+      "duration_s": 632,
+      "failure_kind": "none",
+      "job_id": 146617206418,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206418"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:27:05Z",
+      "completed_at": "2026-12-07T12:54:04Z",
+      "duration_s": 1619,
+      "failure_kind": "none",
+      "job_id": 146617206337,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206337"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T12:18:45Z",
+      "completed_at": "2026-12-07T12:31:22Z",
+      "duration_s": 757,
+      "failure_kind": "test",
+      "job_id": 146617206475,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206475",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:23:10Z",
+      "completed_at": "2026-12-07T12:31:00Z",
+      "duration_s": 470,
+      "failure_kind": "none",
+      "job_id": 146617206331,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206331"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-07T12:27:11Z",
+      "completed_at": "2026-12-07T12:37:32Z",
+      "duration_s": 621,
+      "failure_kind": "none",
+      "job_id": 146617206409,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146617206409"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:56Z",
+      "completed_at": "2026-12-07T13:27:08Z",
+      "duration_s": 732,
+      "failure_kind": "test",
+      "job_id": 146660798237,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798237",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:56Z",
+      "completed_at": "2026-12-07T13:25:13Z",
+      "duration_s": 617,
+      "failure_kind": "test",
+      "job_id": 146660798178,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798178",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:57Z",
+      "completed_at": "2026-12-07T13:31:29Z",
+      "duration_s": 992,
+      "failure_kind": "test",
+      "job_id": 146660798650,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798650",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:56Z",
+      "completed_at": "2026-12-07T13:22:50Z",
+      "duration_s": 474,
+      "failure_kind": "test",
+      "job_id": 146660798231,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798231",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:56Z",
+      "completed_at": "2026-12-07T13:22:21Z",
+      "duration_s": 445,
+      "failure_kind": "test",
+      "job_id": 146660798185,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798185",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:57Z",
+      "completed_at": "2026-12-07T13:27:27Z",
+      "duration_s": 750,
+      "failure_kind": "test",
+      "job_id": 146660798129,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798129",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:57Z",
+      "completed_at": "2026-12-07T13:26:10Z",
+      "duration_s": 673,
+      "failure_kind": "test",
+      "job_id": 146660798302,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798302",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:57Z",
+      "completed_at": "2026-12-07T13:24:57Z",
+      "duration_s": 600,
+      "failure_kind": "test",
+      "job_id": 146660798466,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798466",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-07T13:14:56Z",
+      "completed_at": "2026-12-07T13:25:04Z",
+      "duration_s": 608,
+      "failure_kind": "test",
+      "job_id": 146660798282,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/47815601428/job/146660798282",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    }
+  ]
+}

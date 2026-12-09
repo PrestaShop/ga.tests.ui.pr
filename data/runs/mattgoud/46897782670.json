@@ -1,0 +1,832 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 46897782670,
+  "run_number": 2,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-02T14:01:03Z",
+  "updated_at": "2026-12-02T14:21:30Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46897782670",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 3,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:04:22Z",
+      "completed_at": "2026-12-02T14:21:29Z",
+      "duration_s": 1027,
+      "failure_kind": "test",
+      "job_id": 143520925316,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/46897782670/job/143520925316",
+      "failing_tests": [
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/01_enableDisableDemoMode.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should enable demo mode and check stats",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Enable/Disable demo mode & check stats",
+          "title": "should disable demo mode and check stats",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/01_enableDisableDemoMode.ts",
+          "line": 53
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should go to 'Customer Service > Merchandise Returns' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > PRE-TEST: Enable merchandise returns",
+          "title": "should enable merchandise returns",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/customerService/merchandiseReturns/index.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 95
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should click on Active shopping carts link and check shopping carts page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go back to dashboard page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should get the number of active shopping carts",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 126
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to login page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should sign in with default customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 145
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should add product to cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to delivery step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 169
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go to payment step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 180
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should choose payment method and confirm the order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'reload')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Online visitor & Active shopping carts > Check Active shopping carts",
+          "title": "should check the number of active shopping carts",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should get Orders number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 220
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should click on Orders link and check Orders page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 226
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should change the first order status to Processing in progress",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 235
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 242
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check orders",
+          "title": "should check Orders number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 251
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should get Return/Exchange number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should click on Return/Exchange link and check merchandise returns page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 266
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to orders page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should change the first order status to Delivered",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 288
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 295
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 304
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to account page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 314
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to 'Order history and details' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 323
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should go to the first order in the list and check the existence of order return form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 332
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should create a merchandise return",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 341
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should close the FO page and go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Return/Exchanges",
+          "title": "should check Return/Exchange number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 360
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Abandoned carts",
+          "title": "should check Abandoned carts number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 369
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check Abandoned carts",
+          "title": "should click on Abandoned carts link and check Shopping carts page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 376
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 387
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should get out of stock products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 396
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should click on Out of stock products link and check Monitoring page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 402
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go to 'Catalog > Products' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should click on 'New product' button and check new product modal",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 425
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should choose 'Standard product' and go to new product page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 432
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should create out of stock product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 442
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 449
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check currently pending block > Check out of stock products",
+          "title": "should check out of stock products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 458
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should get new message number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 469
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should click on New messages link and check Customer service page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 475
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should view my store",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 484
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should to contact us page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 494
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should send message to customer service",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 503
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 512
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 521
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check new messages",
+          "title": "should check the number of new messages",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 530
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check Product reviews",
+          "title": "should get the number of product reviews",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 539
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check notifications block > Check Product reviews",
+          "title": "should click on Products reviews link and check Product comments page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 546
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 558
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of customers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 567
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of new subscriptions",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 573
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block",
+          "title": "should get the number of total subscribers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 579
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should click on New customers link and check Customers page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 586
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should create new customer and enable newsletter status",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 595
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 606
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Customers",
+          "title": "should check the number of new customers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 615
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should check the number of new subscriptions",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 624
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should click on new subscriptions link and check Stats page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 631
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check New Subscriptions",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 640
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should check the number of total subscribers",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 651
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should click on Total subscribers link and check Newsletter subscription page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 658
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Customers & Newsletters block > Check Total subscribers",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 667
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should get the number of visits",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 680
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should click on Visits link and check Stats page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 686
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Visits",
+          "title": "should go back to dashboard page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 695
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Traffic Sources",
+          "title": "should check traffic sources",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should click on configure link",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 722
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 729
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 739
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should reset the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 758
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > Configuration",
+          "title": "should update the form",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 768
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should go 'Customers > Customers' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should filter list by customer email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should delete customer and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete customer",
+          "title": "should reset filter and check the number of customers",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should go to 'Catalog > Products' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should click on delete product button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should delete product",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Delete product 'Frozen Bamboo Bike'",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should go to 'Customer Service > Merchandise Returns' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Activity overview > POST-TEST: Disable merchandise returns",
+          "title": "should disable merchandise returns",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/customerService/merchandiseReturns/index.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should check the title of Recent orders tab",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should click on details icon of the first row and check Order details page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 50
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Recent orders tab",
+          "title": "should go back to dashboard page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 59
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Best sellers tab",
+          "title": "should click on best sellers tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Best sellers tab",
+          "title": "should check that the best sellers table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Most viewed tab",
+          "title": "should click on most viewed tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 88
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Most viewed tab",
+          "title": "should check that the most viewed table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 98
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Top searches tab",
+          "title": "should check top searchers tab and check the title",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 106
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Check Top searches tab",
+          "title": "should check that the top searchers table is visible",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 116
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should click on configure link",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should change value to 5 and check all tabs",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 131
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should click on configure link",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - Dashboard : Products and sales > Check Online visitor & Active shopping carts > Configuration",
+          "title": "should change value to 10 and check all tabs",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/03_productsAndSales.ts",
+          "line": 162
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 37
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should open the help side bar and check the document title",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - dashboard : Help card in dashboard page",
+          "title": "should close the help side bar",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/01_dashboard/04_helpCard.ts",
+          "line": 53
+        }
+      ],
+      "test_counts": {
+        "passing": 0,
+        "failing": 112,
+        "pending": 0
+      }
+    }
+  ]
+}
