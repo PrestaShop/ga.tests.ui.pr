@@ -114,14 +114,15 @@ on:
         default: '8.1'
       node_version:
         type: choice
-        description: Node version
+        description: Node version (Auto = the one the core builds with)
         required: true
         options:
+          - 'Auto'
           - '14.21.3'
           - '16.20.1'
           - '20.19.5'
           - '26.13.1'
-        default: '20.19.5'
+        default: 'Auto'
       DB_SERVER:
         type: choice
         description: Database
@@ -132,9 +133,19 @@ on:
         default: 'mysql'
 
 jobs:
+  # Resolves an `Auto` Node version, the one the core builds its assets with
+  prep:
+    name: Resolve PR context
+    uses: ./.github/workflows/prep-pr-context.yml
+    with:
+      PR_NUMBER: ${{ inputs.pr_number }}
+      PHP_VERSION: ${{ inputs.php_version }}
+      NODE_VERSION: ${{ inputs.node_version }}
+
   build-shop:
     name: Prebuild shop and export artifacts for ${{ inputs.test_command }}
     if: inputs.test_command != 'sanity'
+    needs: prep
     uses: ./.github/workflows/build-shop.yml
     with:
       pr_number: ${{ inputs.pr_number }}
@@ -142,19 +153,19 @@ jobs:
       ps_mode_dev: ${{ inputs.ps_mode_dev }}
       rebase_or_merge: ${{ inputs.rebase_or_merge }}
       php_version: ${{ inputs.php_version }}
-      node_version: ${{ inputs.node_version }}
+      node_version: ${{ needs.prep.outputs.node_version }}
       DB_SERVER: ${{ inputs.DB_SERVER }}
 
   test-pr:
     name: Run single campaign ${{ inputs.test_command }}
     if: inputs.test_command != 'sanity'
-    needs: build-shop
+    needs: [prep, build-shop]
     uses: ./.github/workflows/test-with-prebuilt-shop.yml
     with:
       base_branch: ${{ inputs.base_branch }}
       ps_mode_dev: ${{ inputs.ps_mode_dev }}
       php_version: ${{ inputs.php_version }}
-      node_version: ${{ inputs.node_version }}
+      node_version: ${{ needs.prep.outputs.node_version }}
       test_command: ${{ inputs.test_command }}
       fast_fail: ${{ inputs.fast_fail }}
       take_screenshot_after_each_step: ${{ inputs.take_screenshot_after_each_step }}
@@ -164,6 +175,7 @@ jobs:
   sanity-test:
     name: Run sanity campaign
     if: inputs.test_command == 'sanity'
+    needs: prep
     uses: ./.github/workflows/test-sanity.yml
     with:
       pr_number: ${{ inputs.pr_number }}
@@ -171,7 +183,7 @@ jobs:
       ps_mode_dev: ${{ inputs.ps_mode_dev }}
       rebase_or_merge: ${{ inputs.rebase_or_merge }}
       php_version: ${{ inputs.php_version }}
-      node_version: ${{ inputs.node_version }}
+      node_version: ${{ needs.prep.outputs.node_version }}
       fast_fail: ${{ inputs.fast_fail }}
       take_screenshot_after_each_step: ${{ inputs.take_screenshot_after_each_step }}
       DB_SERVER: ${{ inputs.DB_SERVER }}
