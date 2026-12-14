@@ -52,3 +52,9 @@ When you submit your run, a new line workflow is launched, with parallel jobs.
 You can enter each job to check which step is failing. And you can also download screenshots from summary view.
 
 ![img.png](imgs/readme6.png)
+
+## Statistics
+
+The statistics on the campaigns (which ones are flaky, how often a retry rescues them, which
+scenario fails) are published at https://build.prestashop-project.org/ui-tests-stats/. Their
+tool lives in [PrestaShop/ui-tests-stats](https://github.com/PrestaShop/ui-tests-stats).
