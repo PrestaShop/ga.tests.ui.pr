@@ -1,5 +1,11 @@
 # Testing Pull Request
 
+> [!IMPORTANT]
+> The UI tests now run from the PrestaShop repository itself: launch the **UI tests campaigns** workflow from your fork
+> of PrestaShop, there is nothing to fork here any more. See
+> [how to run the campaigns on GitHub](https://github.com/PrestaShop/PrestaShop/blob/develop/tests/UI/README.md#how-to-run-the-campaigns-on-github).
+> This repository is no longer maintained and will be archived.
+
 ## Why use it ?
 Sometimes, when creating a new pull request, running `Sanity tests` is not enough, So you need to run all existing tests on it.
 This repository will help you do that.
